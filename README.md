@@ -2,6 +2,8 @@
 
 Aplicação web desenvolvida como parte do desafio de Lógica de Programação do programa **ONE (Oracle Next Education)** em parceria com a **Alura**. O projeto permite criptografar e descriptografar mensagens de texto em tempo real utilizando regras específicas de substituição de vogais.
 
+🔗 **Acesse o projeto online:** [decodificador-textos-zeta.vercel.app](https://decodificador-textos-zeta.vercel.app/)
+
 ---
 
 ## ✨ Funcionalidades
