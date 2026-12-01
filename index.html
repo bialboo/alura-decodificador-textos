@@ -5,49 +5,59 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="stylesheet" href="style.css" />
-  <link rel="shortcut icon" type="imagex/png" href="./assets/lupa.ico">
-  <title>Decodificador de Texto</title>
+  <link rel="shortcut icon" type="image/x-icon" href="./assets/lupa.ico" />
+  <title>Decodificador de Texto | Beatriz Vieira</title>
 </head>
 
-    <header class="cabecalho">
-
-    <h1>Alura - Oracle Next Education</h1>
-
-    </header>
 <body>
+  <header class="cabecalho">
+    <div class="cabecalho__logo-box">
+      <img class="cabecalho__logo" src="./assets/logo-alura.png" alt="Logo Alura" />
+    </div>
+    <div class="cabecalho__titulos">
+      <h1>Alura - Oracle Next Education</h1>
+      <span class="cabecalho__subtitulo">Decodificador de Texto • Challenge ONE</span>
+    </div>
+  </header>
+
   <main class="principal">
     <section class="conteudo-principal">
-      <textarea class="input-text" placeholder="Digite seu texto:" cols="40" rows="13"></textarea>
-      
-      <p>
-        <span>
-          <img src="./assets/alerta.png" alt="Alerta" width="16px" height="16px"/>
-        </span>
-        <span class="info" style="font-size: 12px">Apenas letras minúsculas e sem acento.</span>
-      </p>
-      
+      <div class="input-wrapper">
+        <textarea class="input-text" placeholder="Digite seu texto aqui..."></textarea>
+      </div>
+
+      <div class="aviso-container">
+        <img src="./assets/alerta.png" alt="Alerta" width="16" height="16" />
+        <span class="info">Apenas letras minúsculas e sem acento.</span>
+      </div>
+
       <div class="container-btt">
-        <button class="btt-criptografar" type="button" onclick="criptografar()">Criptografar</button>
-        <button class="btt-descriptografar" type="button" onclick="descriptografar()">Descriptografar</button>
+        <button class="btt-criptografar" type="button" onclick="criptografar()">
+          Criptografar
+        </button>
+        <button class="btt-descriptografar" type="button" onclick="descriptografar()">
+          Descriptografar
+        </button>
       </div>
     </section>
 
-    <div class="display-texto fade-in">
+    <aside class="display-texto">
       <div class="resultado-texto">
-        <img class="imagem-conteudo" src="./assets/procurando.png" alt="Menina com uma lupa"/>
+        <img class="imagem-conteudo" src="./assets/procurando.png" alt="Ilustração de personagem com lupa" />
         <h3>Nenhum texto encontrado :(</h3>
-        <p>Digite um texto que você deseja criptografar ou descriptografar.</p>
+        <p>Digite um texto ao lado que você deseja criptografar ou descriptografar.</p>
       </div>
-    </div>
+    </aside>
   </main>
 
   <footer class="footer">
-    <p class="footer__text"><strong>Alura - Oracle Next Education.</strong></p>
-    <p class="footer__text">Desenvolvido por Beatriz Vieira.</p>
+    <p class="footer__text"><strong>Alura - Oracle Next Education</strong></p>
+    <p class="footer__text">
+      Desenvolvido por <a href="https://github.com/bialboo" target="_blank" rel="noopener noreferrer">Beatriz Vieira</a>
+    </p>
   </footer>
 
   <script src="app.js"></script>
-
 </body>
 
 </html>
